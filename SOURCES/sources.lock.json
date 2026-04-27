@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "v4.35.0.tar.gz",
+      "gost12": "902d831690d7ff5ddfd43a32f48e134bbc2df5ecda9cec9f0a85cfacd79200ed",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "v4.35.0.tar.gz",
+      "remote_url": "https://github.com/michaeljones/breathe/archive/v4.35.0.tar.gz",
+      "sha256": "55b54723752fc04b892a0f868782b1df65e69db6ca94fb32cf04be495bfd7841",
+      "size": 212932,
+      "token": "https://github.com/michaeljones/breathe/archive/v4.35.0.tar.gz",
+      "wanted": "v4.35.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-breathe",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "4.35.0-1",
+    "name": "python3-breathe",
+    "release": "1",
+    "version": "4.35.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-breathe.spec",
+    "gost12": "631f9b05ee2d475877d9e3136b89fff9e68099a6f75f5da4ec61fa461f1a211b",
+    "preprocessed_sha256": "3cf5013faef7d035c86a8b85c45a73bc434dd12b4c69066b38666a9ad68811fa",
+    "sha256": "139eddf327165c2e22e85205f12c8701f83f1ed564abef3de561dfc8e0a4be32"
+  }
+}

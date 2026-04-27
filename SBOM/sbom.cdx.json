@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/michaeljones/breathe"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "python3-breathe",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-breathe"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.35.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "139eddf327165c2e22e85205f12c8701f83f1ed564abef3de561dfc8e0a4be32"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ef95983bcdd757c86c1d3d8d46dff317a18ca15d16a8ff2a8e77c7d8cdb9e3dd"
+        }
+      ],
+      "purl": "pkg:rpm/python3-breathe@4.35.0-1",
+      "type": "library",
+      "version": "4.35.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "55b54723752fc04b892a0f868782b1df65e69db6ca94fb32cf04be495bfd7841"
+        }
+      ],
+      "name": "v4.35.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/michaeljones/breathe/archive/v4.35.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "v4.35.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "breathe",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-breathe"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-breathe"
+        }
+      ],
+      "purl": "pkg:pypi/breathe@4.35.0",
+      "type": "library",
+      "version": "4.35.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/michaeljones/breathe"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "python3-breathe",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-breathe"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.35.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "139eddf327165c2e22e85205f12c8701f83f1ed564abef3de561dfc8e0a4be32"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ef95983bcdd757c86c1d3d8d46dff317a18ca15d16a8ff2a8e77c7d8cdb9e3dd"
+        }
+      ],
+      "purl": "pkg:rpm/python3-breathe@4.35.0-1",
+      "type": "library",
+      "version": "4.35.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

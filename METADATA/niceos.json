@@ -1,0 +1,106 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:michaeljones:breathe:*:*:*:*:*:*:*:*",
+      "reason": "github michaeljones/breathe"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-breathe:python3-breathe:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "doxygen >= 1.8.4",
+      "git",
+      "make",
+      "python3-devel",
+      "python3-setuptools"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/breathe@4.35.0",
+    "purl_rpm": "pkg:rpm/python3-breathe@4.35.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "breathe",
+      "version": "4.35.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "ef95983bcdd757c86c1d3d8d46dff317a18ca15d16a8ff2a8e77c7d8cdb9e3dd",
+  "metadata_format": 2,
+  "package_dir": "python3-breathe",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-breathe.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "v4.35.0.tar.gz",
+        "gost12": "902d831690d7ff5ddfd43a32f48e134bbc2df5ecda9cec9f0a85cfacd79200ed",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "v4.35.0.tar.gz",
+        "remote_url": "https://github.com/michaeljones/breathe/archive/v4.35.0.tar.gz",
+        "sha256": "55b54723752fc04b892a0f868782b1df65e69db6ca94fb32cf04be495bfd7841",
+        "size": 212932,
+        "token": "https://github.com/michaeljones/breathe/archive/v4.35.0.tar.gz",
+        "wanted": "v4.35.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.35.0-1",
+    "gost12": "631f9b05ee2d475877d9e3136b89fff9e68099a6f75f5da4ec61fa461f1a211b",
+    "license": "BSD-3-Clause",
+    "name_tag": "python3-breathe",
+    "preprocessed_sha256": "3cf5013faef7d035c86a8b85c45a73bc434dd12b4c69066b38666a9ad68811fa",
+    "release": "1",
+    "sha256": "139eddf327165c2e22e85205f12c8701f83f1ed564abef3de561dfc8e0a4be32",
+    "summary": "Main package for the breathe library for Python 3",
+    "url": "https://github.com/michaeljones/breathe",
+    "version": "4.35.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "michaeljones/breathe"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}
